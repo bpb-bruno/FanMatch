@@ -1,0 +1,41 @@
+# Sistema operacional
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporários
+~$*
+*.tmp
+*.bak
+*.swp
+*.orig
+*.rej
+
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python, caso surjam scripts de apoio
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node, caso surja tooling
+node_modules/
+
+# Capturas não sanitizadas (não versionar originais com dados reais)
+raw-screenshots/
