@@ -1,13 +1,13 @@
-# FanMatch
+# FanMatch — Modelagem de entidades e regras de acesso
 
 Aplicativo de relacionamento para pessoas que torcem pelo mesmo time de futebol.
 Construído em plataforma no-code e documentado aqui como estudo de produto e
 modelagem de dados.
 
-[English](README.md)
+[English](README.en.md)
 
-> **As capturas usam dados fictícios.** Todos os perfis, fotos e nomes deste
-> repositório são placeholders e dados reais foram censurados.
+> **As capturas usam dados fictícios.** Perfis, nomes e fotos foram substituídos
+> por placeholders. Nenhum dado real de usuário é publicado neste repositório.
 
 ## A hipótese
 
@@ -17,6 +17,14 @@ filtra pelo sinal que estrutura a vida social no Brasil: qual time você apoia.
 O FanMatch testa se a identidade clubística é um sinal de afinidade forte o
 bastante para sustentar sozinha uma experiência de match — e se o usuário quer
 esse filtro, ou só quer saber que a outra pessoa entende de futebol.
+
+<p align="center">
+  <img src="screenshots/01.png" alt="Tela de boas-vindas do FanMatch" width="23%">
+  <img src="screenshots/02.png" alt="Tela de login com e-mail e acesso pelo Google" width="23%">
+  <img src="screenshots/03.png" alt="Perfil de descoberta com os botões Fora do gol e Golaço" width="23%">
+  <img src="screenshots/07.png" alt="Seleção de time no onboarding" width="23%">
+</p>
+<p align="center"><sub>Entrada no aplicativo, autenticação, descoberta e escolha de clube</sub></p>
 
 ## O que o aplicativo faz
 
@@ -47,6 +55,14 @@ erDiagram
 ```
 
 Entidades e campos completos: [`docs/data-model.md`](docs/data-model.md)
+Lógica equivalente em código, como ilustração: [`docs/equivalent-logic.md`](docs/equivalent-logic.md)
+
+<p align="center">
+  <img src="fluxo_geral/all_screens.png" alt="Mapa de navegação com todas as telas do aplicativo" width="32%">
+  <img src="fluxo_geral/screens_1.png" alt="Detalhe do fluxo de onboarding" width="32%">
+  <img src="fluxo_geral/screens_2.png" alt="Detalhe do fluxo de descoberta e match" width="32%">
+</p>
+<p align="center"><sub>Grafo completo de telas e detalhes dos dois fluxos principais</sub></p>
 
 ## Regras de negócio
 
@@ -73,6 +89,15 @@ Mais de vinte telas, em quatro grupos:
 - **Social** — feed inicial, clubes, explorar, navegar por membros
 - **Conta** — matchs, chat, perfil, editar perfil, configurações, localização, pagamentos e exclusão de conta
 
+<p align="center">
+  <img src="cadastro/01.png" alt="Etapa de inscrição: e-mail, senha e data de nascimento" width="19%">
+  <img src="cadastro/02.png" alt="Etapa de idade no onboarding" width="19%">
+  <img src="cadastro/03.png" alt="Etapa de seleção de time no onboarding" width="19%">
+  <img src="cadastro/04.png" alt="Etapa de gênero no onboarding" width="19%">
+  <img src="cadastro/05.png" alt="Etapa de objetivo de relacionamento no onboarding" width="19%">
+</p>
+<p align="center"><sub>Sequência de onboarding obrigatória antes de liberar o feed</sub></p>
+
 ## Como foi construído
 
 Construído no **Adalo**, uma plataforma no-code. Não há código-fonte autoral
@@ -86,6 +111,15 @@ entidades:
 
 O aplicativo compila através da plataforma. Nenhum código foi escrito, exportado
 ou é distribuído aqui.
+
+<p align="center">
+  <img src="screenshots/04.png" alt="Tela de perfil público com hábitos e preferências" width="19%">
+  <img src="screenshots/10.png" alt="Tela de Matchs com Golaços, Matchs e Conversas" width="19%">
+  <img src="screenshots/17.png" alt="Modal de nova mensagem listando apenas matchs" width="19%">
+  <img src="screenshots/20.png" alt="Feed social com abas Timeline, Seguindo, Likes e Salvos" width="19%">
+  <img src="screenshots/21.png" alt="Tela de configurações da conta" width="19%">
+</p>
+<p align="center"><sub>Aplicação das regras na interface: perfil, funil de matchs, chat restrito e feed</sub></p>
 
 ## Escopo e limitações
 
@@ -103,7 +137,9 @@ ou é distribuído aqui.
 Modelagem de entidades com cardinalidades e regras de acesso, design de funil
 incluindo estados terminais, e pensamento de produto em um domínio com estrutura
 de grafo real — as mesmas habilidades usadas em modelagem de dados e design de
-contratos. Não demonstra engenharia, escala ou governança.
+contratos.
+
+Não demonstra engenharia, escala, operação ou governança.
 
 ## Autor
 
