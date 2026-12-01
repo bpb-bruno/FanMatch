@@ -4,7 +4,7 @@ Aplicativo de relacionamento para pessoas que torcem pelo mesmo time de futebol.
 Construído em plataforma no-code e documentado aqui como estudo de produto e
 modelagem de dados.
 
-[English](README.en.md)
+[English](README-en.md)
 
 > **As capturas usam dados fictícios.** Perfis, nomes e fotos foram substituídos
 > por placeholders. Nenhum dado real de usuário é publicado neste repositório.
