@@ -1,12 +1,12 @@
-# FanMatch
+# FanMatch — Entity modelling and access rules
 
 A dating app for people who support the same football club. Built on a no-code
-platform and documented here as a product and data-modelling case.
+platform and documented here as a product and entity-modelling study.
 
-[Português](README.pt-BR.md)
+[Português](README.md)
 
-> **Screenshots use fictional data.** All profiles, photos and names in this
-> repository are placeholders or generated content. No real user data is published.
+> **Screenshots use fictional data.** Profiles, names and photos were replaced
+> with placeholders. No real user data is published in this repository.
 
 ## The hypothesis
 
@@ -16,6 +16,14 @@ signal that structures social life in Brazil: which club you support.
 FanMatch tests whether club identity is a strong enough affinity signal to carry
 a matching experience on its own — and whether users want that filter, or just
 want to know that the other person understands football.
+
+<p align="center">
+  <img src="screenshots/01.png" alt="FanMatch welcome screen" width="23%">
+  <img src="screenshots/02.png" alt="Login screen with email and Google sign-in" width="23%">
+  <img src="screenshots/03.png" alt="Discovery profile with the Fora do gol and Golaço buttons" width="23%">
+  <img src="screenshots/07.png" alt="Club selection during onboarding" width="23%">
+</p>
+<p align="center"><sub>App entry, authentication, discovery and club selection</sub></p>
 
 ## What the app does
 
@@ -45,7 +53,15 @@ erDiagram
     CONVERSATION ||--o{ MESSAGE : "contains"
 ```
 
-Full entity and field detail: [`docs/data-model.md`](docs/data-model.md)
+Full entities and fields: [`docs/data-model.md`](docs/data-model.md)
+Equivalent logic in code, as an illustration: [`docs/equivalent-logic.md`](docs/equivalent-logic.md)
+
+<p align="center">
+  <img src="fluxo_geral/all_screens.png" alt="Navigation map with every screen in the app" width="32%">
+  <img src="fluxo_geral/screens_1.png" alt="Detail of the onboarding flow" width="32%">
+  <img src="fluxo_geral/screens_2.png" alt="Detail of the discovery and match flow" width="32%">
+</p>
+<p align="center"><sub>Full screen graph and details of the two main flows</sub></p>
 
 ## Business rules
 
@@ -72,6 +88,15 @@ Over twenty screens, in four groups:
 - **Social** — home feed, clubs, explore, browse members
 - **Account** — matchs, chat, profile, edit profile, settings, location, payments, delete account
 
+<p align="center">
+  <img src="cadastro/01.png" alt="Sign-up step: email, password and date of birth" width="19%">
+  <img src="cadastro/02.png" alt="Age step in onboarding" width="19%">
+  <img src="cadastro/03.png" alt="Club selection step in onboarding" width="19%">
+  <img src="cadastro/04.png" alt="Gender step in onboarding" width="19%">
+  <img src="cadastro/05.png" alt="Relationship goal step in onboarding" width="19%">
+</p>
+<p align="center"><sub>Mandatory onboarding sequence before the feed unlocks</sub></p>
+
 ## How it was built
 
 Built on **Adalo**, a no-code platform. There is no authored source code in this
@@ -84,6 +109,15 @@ project. The work documented here is product design and entity modelling:
 
 The app compiles through the platform. No code was written, exported or is
 distributed here.
+
+<p align="center">
+  <img src="screenshots/04.png" alt="Public profile screen with habits and preferences" width="19%">
+  <img src="screenshots/10.png" alt="Matchs screen with Golaços, Matches and Conversations" width="19%">
+  <img src="screenshots/17.png" alt="New-message modal listing matches only" width="19%">
+  <img src="screenshots/20.png" alt="Social feed with Timeline, Following, Likes and Saved tabs" width="19%">
+  <img src="screenshots/21.png" alt="Account settings screen" width="19%">
+</p>
+<p align="center"><sub>Rules applied in the interface: profile, match funnel, restricted chat and feed</sub></p>
 
 ## Scope and limitations
 
@@ -100,8 +134,9 @@ distributed here.
 
 Entity modelling with cardinalities and access rules, funnel design including
 terminal states, and product thinking in a domain with real graph structure —
-the same skills used in data modelling and contract design. It does not
-demonstrate engineering, scale or governance.
+the same skills used in data modelling and contract design.
+
+It does not demonstrate engineering, scale, operations or governance.
 
 ## Author
 
