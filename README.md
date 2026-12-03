@@ -9,6 +9,11 @@ modelagem de dados.
 > **As capturas usam dados fictícios.** Perfis, nomes e fotos foram substituídos
 > por placeholders. Nenhum dado real de usuário é publicado neste repositório.
 
+[![Status](https://img.shields.io/badge/status-portfolio%20case%20study-6B7280)](#escopo-e-limitações)
+[![Focus](https://img.shields.io/badge/focus-entity%20modelling%20%7C%20access%20rules-15803D)](#o-que-este-projeto-demonstra)
+[![Platform](https://img.shields.io/badge/platform-no--code%20Adalo-B42318)](#como-foi-construído)
+[![Data model](https://img.shields.io/badge/data%20model-8%20entities%20%7C%209%20rules-0F766E)](#modelo-de-dados)
+
 ## A hipótese
 
 Aplicativos de relacionamento filtram por distância, idade e interesses. Nenhum
